@@ -116,7 +116,7 @@ export default function Home() {
         </div>
 
         {/* Action Buttons */}
-        <div className="flex sm:h-auto h-20 gap-2 mb-8 max-[425px]:flex-col flex-row">
+        <div className="flex min-[425px]:h-auto h-30 gap-2 mb-8 max-[425px]:flex-col flex-row">
           <Button
             size="lg"
             onClick={() => setIsFormOpen(true)}
